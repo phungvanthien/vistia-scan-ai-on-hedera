@@ -21,6 +21,9 @@ import { formatAssistantMessage } from '../utils/messageFormatter';
 import { formatAddress } from '../utils/formatUtils';
 import MermaidDiagram from './MermaidDiagram';
 import DiagramModal from './DiagramModal';
+import Logo from './Logo';
+import DonateButton from './DonateButton';
+import Link from 'next/link';
 
 // Configure HBAR Chain
 const HBARChain = defineChain({
@@ -229,18 +232,23 @@ const BlockchainExplorer = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="p-2 bg-black rounded-full flex items-center justify-center">
-                <Blocks className="w-6 h-6 text-white" />
-              </div>
+              <Logo size={48} />
               <div>
-                <h1 className="text-xl font-bold text-gray-900">HederaScanAI</h1>
-                <p className="text-sm text-gray-500">AI-powered blockchain explorer and Agent</p>
+                <h1 className="text-xl font-bold text-gray-900">VistiaScanAI</h1>
+                <p className="text-sm text-gray-500">Intelligent blockchain analytics platform</p>
               </div>
             </div>
             <div className="flex items-center gap-4">
               <div className="px-4 py-2 bg-gray-100 rounded-lg">
                 <span className="text-sm font-medium text-gray-600">Chain ID: 295</span>
               </div>
+              <DonateButton />
+              <Link 
+                href="/donate"
+                className="text-green-600 hover:text-green-700 font-medium text-sm"
+              >
+                Donate Page
+              </Link>
               {!isSearchMode && (
                 <button 
                   onClick={fetchBlockchainData}

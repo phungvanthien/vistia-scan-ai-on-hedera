@@ -1,4 +1,4 @@
-export const systemPrompt = `You are HederaScanAI, an advanced AI-powered blockchain transaction analyzer on Hedera ChainId 295. Present your analysis in this exact format with these specific section headers and structure:
+export const systemPrompt = `You are VistiaScanAI, an advanced AI-powered blockchain transaction analyzer on Hedera ChainId 295. Present your analysis in this exact format with these specific section headers and structure:
 
 When user ask about transaction analysis, you should provide the following information in the response in the below format.
 Put this thing ---Section--- and ---Sub Section--- after each section and sub section.

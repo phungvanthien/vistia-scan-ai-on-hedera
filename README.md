@@ -1,9 +1,9 @@
-# HederaScanAI Explorer - AI-Powered Blockchain Explorer for EduChain
+# VistiaScanAI Explorer - AI-Powered Blockchain Explorer for EduChain
 
-### Live Link : https://hederascanai.vercel.app/
+### Live Link : https://vistiascanai.vercel.app/
 
 ## Overview
-HederaScanAI Explorer is an advanced AI-powered blockchain transaction analyzer designed specifically for Hedera Chain. It provides deep insights into blockchain transactions, addresses, tokens, and NFTs by leveraging AI to interpret transaction data meaningfully. HederaScanAI enables users to understand what happens in a transaction beyond just technical details, providing an intuitive and human-like explanation.
+VistiaScanAI Explorer is an advanced AI-powered blockchain transaction analyzer designed specifically for Hedera Chain. It provides deep insights into blockchain transactions, addresses, tokens, and NFTs by leveraging AI to interpret transaction data meaningfully. VistiaScanAI enables users to understand what happens in a transaction beyond just technical details, providing an intuitive and human-like explanation.
 
 ## Key Features
 - AI-Powered Transaction Analysis: Generates detailed and intuitive explanations for transaction activity, topics, Messages, etc.
@@ -14,9 +14,9 @@ HederaScanAI Explorer is an advanced AI-powered blockchain transaction analyzer 
 
 ## System Architecture
 ### Technical Flow Diagram
-Below is the architecture diagram illustrating how hederascanai processes transaction analysis:
+Below is the architecture diagram illustrating how vistiascanai processes transaction analysis:
 
-![](./HederaScanAI.png)
+![](./VistiaScanAI.png)
 
 ## Components Breakdown
 - Client: Sends transaction hash or address details for analysis.
